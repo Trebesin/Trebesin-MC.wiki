@@ -25,4 +25,6 @@ Hi, in this tutorial you will learn how to make a poster (similar to maps on jav
 * type "done"
 * the last thing you have to do is put the texture file (has to be 128x128 pixels, .png file) with the name: [blockId].png in directory: Trebesin-MC\development_resource_packs\Trebesin mod [RP]\textures\. keep in note that this has to be done for each poster
 * increment 1 in the last digit of version in header: Trebesin-MC\development_resource_packs\Trebesin mod [RP]\manifest.json OR clear your server cache in <minecraft settings>->storage->cached data->Trebesin
-## The poster is now in creative menu with the Display name!
+* create a pull request to the "beta" or "stable" branch (stable will be faster).
+
+**The poster will be in creative menu with the display name once the pull request is accepted!**

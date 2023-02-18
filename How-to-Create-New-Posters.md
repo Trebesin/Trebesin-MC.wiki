@@ -1,4 +1,3 @@
-# How to Create New Posters
 Hi, in this tutorial you will learn how to make a poster (similar to maps on java) with a few simple steps
 
 * First of all open your branch in vscode and make sure you have **nodejs** installed.
